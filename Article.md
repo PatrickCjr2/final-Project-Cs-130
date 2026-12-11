@@ -1,6 +1,6 @@
 # Going 6 Over in Chicago Now Costs $35. Here's What That Did
 
-*By Patrick Castrechini · CS-130: Intro to Programming in Python · December 2026*
+*By Patrick Castrechini · CS-130: Intro to Programming in Python · December 10 2026*
 
 Imagine you are running late for work. You are going a few miles over the limit, no cop in sight, and you think you are fine. Then a ticket shows up in the mail anyway.
 
